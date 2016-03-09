@@ -1,0 +1,1 @@
+Follow [this link](http://sdk.rethinkrobotics.com/wiki/Workstation_Setup) starting at step 4.
